@@ -1,0 +1,14 @@
+{
+  "name": "preregistro-playwright-e2e",
+  "version": "1.0.0",
+  "description": "Pruebas E2E automatizadas en Playwright para el flujo de Preregistro de asociado (App Espina Bífida).",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0"
+  }
+}
