@@ -3,8 +3,8 @@
 **Alumno:** Emiliano Sánchez Moreno
 **Fecha:** 30 de abril de 2026
 **Flujo seleccionado:** Preregistro de asociado (`/registro-preregistro`)
-**Repositorio:** https://github.com/a01722831/Sem6EspinaBifida
-**Archivo de pruebas:** [`appespinabifida/tests/e2e/preregistro.spec.ts`](https://github.com/a01722831/Sem6EspinaBifida/blob/rama-emi/appespinabifida/tests/e2e/preregistro.spec.ts)
+**Repositorio:** https://github.com/emisanzmor/preregistro-playwright-e2e
+**Archivo de pruebas:** https://github.com/emisanzmor/preregistro-playwright-e2e/blob/main/tests/e2e/preregistro.spec.ts
 
 ---
 
